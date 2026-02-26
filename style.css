@@ -1,0 +1,83 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: "Golos Text", sans-serif;
+  font-style: normal;
+  line-height: normal;
+  font-weight: 500;
+}
+
+.mainSpace{
+  width: 400px;
+  height: 561px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #D6D9FF 0%, #F5F5F5 100%);
+  position: relative;
+  margin: 50px auto 0;
+  text-align: center;
+}
+
+.header-container{
+  display: flex;
+  align-items: center;
+  padding: 12px 0px 8px 144px;
+}
+
+.header-container h1{
+  width: auto;
+  color: #8B8597;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+  margin-left: 9px;
+}
+
+.icon-menu-icon{
+  margin-left: 97px;
+  margin-right: 5px;
+}
+
+.lineOne{
+  height: 1px;
+  background-color: #fff; 
+  border: none;            /* Убираем стандартную рамку */
+  margin: 0;               /* Убираем отступы */
+  width: 100%;
+}
+
+.timer-block-border {
+  width: 279px;
+  height: 279px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #AEAEFF 0%, #CFCFFF 100%);
+  margin: 16px auto 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.blockUp{
+  width: 267px;
+  height: 267px;
+  border-radius: 50%;
+  background: #fff;
+
+  text-align: center;
+}
+
+.timer{
+  padding-top: 83px;
+  color: #736B92;
+  font-size: 64px;
+  font-weight: 500;
+}
+
+.timer-status{
+  color: #D9DBF0;
+  font-size: 20px;
+  font-weight: 500;
+}
