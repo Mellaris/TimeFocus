@@ -39,13 +39,14 @@
 .icon-menu-icon{
   margin-left: 97px;
   margin-right: 5px;
+  cursor: pointer;
 }
 
 .lineOne{
-  height: 1px;
+  height: 2px;
   background-color: #fff; 
-  border: none;            /* Убираем стандартную рамку */
-  margin: 0;               /* Убираем отступы */
+  border: none;    
+  margin: 0;               
   width: 100%;
 }
 
@@ -80,4 +81,99 @@
   color: #D9DBF0;
   font-size: 20px;
   font-weight: 500;
+}
+
+.time-buttons{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+.time-buttons button{
+  width: 97px;
+  height: 35px;
+  border-radius: 12px;
+  outline: none;
+  border: none;
+  color: #FFF;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 23px;
+  cursor: pointer;
+}
+
+.time-btnOne{
+  background: #EDA0AC;
+}
+.time-btnTwo{
+  background: #C3DFE0;
+}
+.time-btnThree{
+  background: #BDA7DD;
+}
+
+.custom-time input{
+  width: 242px;
+  height: 33px;
+  border-radius: 12px;
+  border: 1px solid #EFEDEE;
+  background: #FFF;
+  text-align: center;
+  color: #8B8597;
+  border: none;
+  outline: none;
+  margin-top: 14px;
+}
+
+.start-btn{
+  width: 121px;
+  height: 35px;
+  border-radius: 12px;
+  background: #EDA0AC;
+  margin-top: 18px;
+  color: #FFF;
+  font-size: 20px;
+  font-weight: 500;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.lineTwo{
+  height: 2px;
+  background-color: #D9DBF0; 
+  border: none;    
+  margin: 0;               
+  width: 100%;
+  margin-top: 18px;
+}
+
+.nav-menu{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 30px;
+  padding-right: 30px;
+  margin-top: 14px;
+}
+.nav-menu a{
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #B4ADCF;
+  text-align: center;
+  gap: 6px; 
+}
+
+.nav-menu li {
+  display: flex;
+}
+
+.award{
+  padding-top: 3px;
 }
